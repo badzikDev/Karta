@@ -1,0 +1,151 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    background-color: #111111;
+    padding-top: 4rem;
+}
+
+article {
+    background-color: #171629;
+    border: 6px solid #474646;
+    padding: 2rem;
+    width: 26rem;
+    margin-inline: auto;
+    box-shadow: 1rem 1rem 0px #1c1d1d;
+    text-align: center;
+}
+
+img {
+    border-radius: 50%;
+    border: 5px solid #ffffff;
+    width: 10rem;
+    display: block;
+    margin-inline: auto;
+}
+
+p.title {
+    background-color: #d74343;
+    display: inline-block;
+    margin-inline: auto;
+    padding: 5px;
+    margin-bottom: 1rem;
+    color: #ffffff;
+}
+
+p.podnadpis {
+    color: #6b6464;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    color: #ffffff;
+    margin-top: 1rem;
+    
+
+}
+
+blockquote {
+    text-align: left;
+    font-style: italic;
+    color: #7c7b7b;
+    border-left: 3px solid #393939;
+    padding-left: 5px;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display:inline-block;
+    background-color: #131212;
+    width: 30%;
+}
+
+li.attack {
+    border-top: 5px solid #e34747;
+    font-size: 80%;
+}
+
+li.defense {
+    border-top: 5px solid #5ee2e0;
+    margin-left: 5px;
+    margin-right: 5px;
+    font-size: 80%;
+}
+
+li.agility {
+    border-top: 5px solid #f4f86b;
+    font-size: 80%;
+}
+
+span {
+    display: block;
+    color: #6b6464;
+    padding: 10px;
+}
+
+span.hodnota {
+    color: #ffffff;
+    font-size: 150%;
+    padding-bottom: 0;
+}
+
+button {
+    border-radius: 0;
+    margin-top: 20px;
+    display: block;
+    width: 100%;
+    padding: 1.1rem;
+    font-size: 120%;
+    border: 0px;
+}
+
+article:hover {
+    box-shadow: 1rem 1rem 0px #40e6d8;
+    border: 6px solid #40e6d8;
+}
+
+article:hover img {
+    border: 5px solid #40e6d8;
+}
+
+article:hover p.title {
+    background-color: #40e6d8;
+}
+
+article:hover blockquote {
+    border-left: 3px solid #40e6d8;
+}
+
+li.attack:hover {
+    background-color: #ffffff;
+}
+
+li.attack:hover span.hodnota {
+    color: #111111;
+}
+
+li.defense:hover {
+    background-color: #ffffff;
+}
+
+li.defense:hover span.hodnota {
+    color: #111111;
+}
+
+li.agility:hover {
+    background-color: #ffffff;
+}
+
+li.agility:hover span.hodnota {
+    color: #111111;
+}
+
+button:hover {
+    background-color: #d74343;
+    color: #ffffff;
+}
+
